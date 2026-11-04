@@ -1,0 +1,1 @@
+import{c as e,u as t}from"./index-BLzHh7m-.js";t();var n=e();function r({eyebrow:e,title:t,text:r,light:i=!1}){return(0,n.jsxs)(`div`,{className:`section-heading ${i?`light`:``}`,children:[(0,n.jsx)(`span`,{className:`eyebrow`,children:e}),(0,n.jsx)(`h2`,{children:t}),r&&(0,n.jsx)(`p`,{children:r})]})}export{r as t};
