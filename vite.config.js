@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  base: '/Jaber_Fridhi_Pub/'
+  base: '/Jaber_Fridhi_Pub'
 });
