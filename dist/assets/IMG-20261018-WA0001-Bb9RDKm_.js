@@ -1,1 +1,0 @@
-var e=`/assets/IMG-20261018-WA0001-VuEjBIMc.jpg`;export{e as t};
