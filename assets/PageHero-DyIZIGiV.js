@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./createLucideIcon-C-bNdaTa.js";t();var n=e();function r({eyebrow:e,title:t,text:r}){return(0,n.jsx)(`section`,{className:`page-hero`,children:(0,n.jsxs)(`div`,{className:`container`,children:[(0,n.jsx)(`span`,{className:`eyebrow`,children:e}),(0,n.jsx)(`h1`,{children:t}),r&&(0,n.jsx)(`p`,{children:r})]})})}export{r as t};
