@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { ArrowUpLeft } from "lucide-react";
-export default function ServiceCard({ service, featured = false }) {
+export default function ServiceCard({ service, featured = false, exploreLabel = "اكتشف المزيد" }) {
   const Icon = service.icon;
   return (
     <article className={`service-card ${featured ? "featured" : ""}`}>
@@ -25,7 +25,7 @@ export default function ServiceCard({ service, featured = false }) {
       <h3>{service.title}</h3>
       <p>{service.short}</p>
       <Link to="/services" className="text-link">
-        اكتشف المزيد <ArrowUpLeft size={16} />
+        {exploreLabel} <ArrowUpLeft size={16} />
       </Link>
     </article>
   );
